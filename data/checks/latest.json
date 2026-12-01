@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:15:24Z",
+ "generated": "2026-12-01T06:30:59Z",
  "latest": {
   "pravo-khabarovsk|russia/khabarovsk/acts": {
    "attempt": 1,
@@ -12,26 +12,34 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1182,
+    "checked": 1185,
     "current": 1182,
     "gone": 0,
     "held": 1182,
     "newest_in_repo": "2026-11-27",
-    "pending": 0,
+    "pending": 3,
     "repo": 1182,
-    "source_in_scope": 1182
+    "source_in_scope": 1185
    },
-   "check_id": "ru-pravo-khabarovsk-20261130T052846Z",
-   "commits": null,
+   "check_id": "ru-pravo-khabarovsk-20261201T053415Z",
+   "commits": {
+    "count": 2,
+    "from": "975a5022803f19515cf2c45504eed9cdbbf0b339",
+    "to": "0879cee9ab6b9c894500991eab47929a9c4ab9bf"
+   },
    "corpus": "russia/khabarovsk/acts",
    "error": null,
-   "finished": "2026-11-30T05:29:16Z",
+   "finished": "2026-12-01T05:35:12Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region27: 1182 law-type documents listed (every page read); 1182 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region27: 1185 law-type documents listed (every page read); 1182 held here; 3 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "2700202611300003",
+     "2700202611300004",
+     "2700202611300011"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +47,30 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "2700202611300003",
+     "2700202611300004",
+     "2700202611300011"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1182 law-type documents in block region27; newest published 2026-11-27",
+   "snapshot": "1185 law-type documents in block region27; newest published 2026-11-30",
    "source": "pravo-khabarovsk",
-   "started": "2026-11-30T05:28:46Z",
+   "started": "2026-12-01T05:34:15Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261201-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +79,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 226,
+    "versions_checked": 227,
     "versions_differ": 0
    }
   }
