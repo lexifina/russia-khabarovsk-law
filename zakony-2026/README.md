@@ -1,6 +1,6 @@
 # Khabarovsk Krai: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 11 versions, from 2026-02-02 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region27>
+Законы 2026 · 12 versions, from 2026-02-02 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region27>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -98,3 +98,6 @@
 | Закон № 227 | [227.md](227.md) | 1 | 2026-11-27 |
 | Закон № 228 | [228.md](228.md) | 1 | 2026-11-27 |
 | Закон № 229 | [229.md](229.md) | 1 | 2026-11-27 |
+| Закон № 230 | [230.md](230.md) | 1 | 2026-11-30 |
+| Закон № 231 | [231.md](231.md) | 1 | 2026-11-30 |
+| Закон № 232 | [232.md](232.md) | 1 | 2026-11-30 |
