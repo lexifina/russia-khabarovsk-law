@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:18:07Z",
+ "generated": "2026-12-09T16:09:54Z",
  "latest": {
   "pravo-khabarovsk|russia/khabarovsk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1185,
     "source_in_scope": 1185
    },
-   "check_id": "ru-pravo-khabarovsk-20261208T053635Z",
+   "check_id": "ru-pravo-khabarovsk-20261209T152715Z",
    "commits": null,
    "corpus": "russia/khabarovsk/acts",
    "error": null,
-   "finished": "2026-12-08T05:37:07Z",
+   "finished": "2026-12-09T15:27:46Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region27: 1185 law-type documents listed (every page read); 1185 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1185 law-type documents in block region27; newest published 2026-11-30",
    "source": "pravo-khabarovsk",
-   "started": "2026-12-08T05:36:35Z",
+   "started": "2026-12-09T15:27:15Z",
    "unexplained": 0,
    "update": {
     "parts": []
