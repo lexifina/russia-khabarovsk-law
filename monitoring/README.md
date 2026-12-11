@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Khabarovsk Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:20 UTC, Khabarovsk Krai: Official Internet Portal of Legal Information (region27): 9 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:04 UTC, Khabarovsk Krai: Official Internet Portal of Legal Information (region27): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Khabarovsk Krai: Official Internet Portal of Legal Information (region27)](http://publication.pravo.gov.ru/documents/block/region27) | `zakony-<year>/` | daily | 2026-12-10 00:20 UTC | no change | watched |
+| [Khabarovsk Krai: Official Internet Portal of Legal Information (region27)](http://publication.pravo.gov.ru/documents/block/region27) | `zakony-<year>/` | daily | 2026-12-10 00:20 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:04](checks/2026-12.md#ru-pravo-khabarovsk-20261211t150449z) | pravo-khabarovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:04](checks/2026-12.md#ru-pravo-khabarovsk-20261211t140449z) | pravo-khabarovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:05](checks/2026-12.md#ru-pravo-khabarovsk-20261211t130509z) | pravo-khabarovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:04](checks/2026-12.md#ru-pravo-khabarovsk-20261211t120456z) | pravo-khabarovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:19](checks/2026-12.md#ru-pravo-khabarovsk-20261211t111945z) | pravo-khabarovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:04](checks/2026-12.md#ru-pravo-khabarovsk-20261211t100451z) | pravo-khabarovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:04](checks/2026-12.md#ru-pravo-khabarovsk-20261211t090452z) | pravo-khabarovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:12](checks/2026-12.md#ru-pravo-khabarovsk-20261211t051228z) | pravo-khabarovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:19](checks/2026-12.md#ru-pravo-khabarovsk-20261210t001928z) | pravo-khabarovsk | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:27](checks/2026-12.md#ru-pravo-khabarovsk-20261209t152715z) | pravo-khabarovsk | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 05:36](checks/2026-12.md#ru-pravo-khabarovsk-20261208t053635z) | pravo-khabarovsk | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
