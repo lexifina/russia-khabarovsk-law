@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-18T23:42:52Z",
+ "generated": "2026-12-19T15:09:20Z",
  "latest": {
   "pravo-khabarovsk|russia/khabarovsk/acts": {
-   "attempt": 5,
+   "attempt": 7,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-khabarovsk-20261218T233855Z",
+   "check_id": "ru-pravo-khabarovsk-20261219T150459Z",
    "commits": null,
    "corpus": "russia/khabarovsk/acts",
    "error": "RuntimeError: russia-khabarovsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-18T23:38:56Z",
+   "finished": "2026-12-19T15:05:02Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-khabarovsk",
-   "started": "2026-12-18T23:38:55Z",
+   "started": "2026-12-19T15:04:59Z",
    "unexplained": 0,
    "verify": null
   }
